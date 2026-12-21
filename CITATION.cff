@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+type: software
+message: "If you use Streamreach in research, please cite the version you used."
+title: "Streamreach"
+abstract: "Bidirectional streamline connectivity on 2D and 3D grids."
+authors:
+  - family-names: Ren
+    given-names: Junyi
+    email: jyren9871@gmail.com
+version: "0.3.0"
+license: MIT
+keywords:
+  - streamlines
+  - field lines
+  - magnetic connectivity
+  - plasma physics
+  - CUDA

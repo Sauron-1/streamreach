@@ -1,0 +1,20 @@
+/build*/
+/dist/
+.venv*/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+/scratch/
+/study/
+
+# Local dependency checkouts and development files
+/thirdparty/pybind11
+/thirdparty/xsimd
+/CMakeUserPresets.json
+*.egg-info/
+*.swp
+*.swo
+.DS_Store
